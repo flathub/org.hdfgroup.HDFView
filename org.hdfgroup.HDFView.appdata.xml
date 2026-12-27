@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2022 Martin Blanchard -->
 <component type="desktop-application">
   <id>org.hdfgroup.HDFView</id>
   <metadata_license>CC0-1.0</metadata_license>
@@ -9,11 +10,9 @@
   <name>HDFView</name>
   <summary>Browse and edit HDF files</summary>
   <url type="bugtracker">https://github.com/HDFGroup/hdfview/issues</url>
-  <url type="contact">https://portal.hdfgroup.org/display/support/Contact+Information</url>
+  <url type="contact">https://forum.hdfgroup.org/</url>
   <url type="donation">https://www.hdfgroup.org/about-us/donate-to-the-hdf-group</url>
-  <url type="faq">https://portal.hdfgroup.org/display/knowledge</url>
-  <url type="help">https://portal.hdfgroup.org/display/HDFVIEW/HDFView</url>
-  <url type="homepage">https://www.hdfgroup.org/downloads/hdfview</url>
+  <url type="homepage">https://www.hdfgroup.org/download-hdfview</url>
   <url type="vcs-browser">https://github.com/HDFGroup/hdfview</url>
   <url type="contribute">https://github.com/HDFGroup/hdfview/blob/master/CONTRIBUTING.md</url>
   <content_rating type="oars-1.1" />
@@ -42,6 +41,9 @@
     <control>pointing</control>
   </recommends>
   <releases>
+    <release version="3.4.1" date="2026-01-30">
+      <url type="details">https://www.hdfgroup.org/2026/01/30/release-of-hdfview-3-4-1-newsletter-208/</url>
+    </release>
     <release version="3.3.2" date="2024-06-04">
       <url type="details">https://www.hdfgroup.org/2024/06/04/release-of-hdfview-3-3-2-newsletter-203/</url>
     </release>
